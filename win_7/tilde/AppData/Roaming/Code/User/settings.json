@@ -1,0 +1,10 @@
+{
+    "workbench.colorTheme": "Monokai Dimmed",
+    "editor.fontSize": 16,
+    "debug.console.fontSize": 16,
+    "terminal.integrated.fontSize": 16,
+    "workbench.startupEditor": "none",
+    "editor.fontFamily": "Fira Code, 微软雅黑",
+    "editor.unicodeHighlight.includeStrings": false,
+    "editor.unicodeHighlight.includeComments": false
+}
